@@ -1,0 +1,5 @@
+# Every member's commit hook and every repository's commit check run code from
+# this repository, so a member of @qoax-community/qoax-lead-devs reviews each
+# change. The ruleset "Agent files need a code owner" on the default branch
+# enforces the review.
+* @qoax-community/qoax-lead-devs
