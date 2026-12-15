@@ -1,0 +1,48 @@
+# Checks the agent skills in .agents/skills. They are copies from
+# qoax-community/qoax-agent-skills, and skills-lock.json pins them.
+#
+# Copy this file to .github/workflows/agent-skills.yml. Pin the action to the
+# commit of a release tag, and put the tag in a comment:
+#   uses: qoax-community/qoax-agent-skills@<commit> # vX.Y.Z
+# Get the commit with: git rev-parse 'vX.Y.Z^{commit}'
+# When the skills bot is installed, its update pull requests move this pin.
+#
+# "Skills are current" fails while main of qoax-agent-skills has a newer
+# skill than skills-lock.json. Merge the update pull request of the bot, or
+# update by hand. It also reports skills from other sources that are behind
+# their upstream. The report does not fail the job.
+name: Agent skills
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lock:
+    name: Skills match the lock
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: qoax-community/qoax-agent-skills@7d0bee852818b5b6985ea09fa7d0b0b3ca287a0e # v1.2.0
+
+  upstream:
+    name: Skills are current
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: qoax-community/qoax-agent-skills@7d0bee852818b5b6985ea09fa7d0b0b3ca287a0e # v1.2.0
+        with:
+          upstream: "true"
+          other-sources: report
