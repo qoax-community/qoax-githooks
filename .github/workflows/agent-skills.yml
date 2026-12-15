@@ -29,7 +29,7 @@ jobs:
     name: Skills match the lock
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: qoax-community/qoax-agent-skills@7d0bee852818b5b6985ea09fa7d0b0b3ca287a0e # v1.2.0
@@ -39,7 +39,7 @@ jobs:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: qoax-community/qoax-agent-skills@7d0bee852818b5b6985ea09fa7d0b0b3ca287a0e # v1.2.0
