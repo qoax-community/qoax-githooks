@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "skills": {
+    "asd-ste100": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/asd-ste100/skills/asd-ste100/SKILL.md",
+      "computedHash": "0259ae0d0118c4d99de600e268456f80e7eba1e8f34bcd1bea890568416a28fe"
+    },
+    "babysit-pr": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/babysit-pr/SKILL.md",
+      "computedHash": "e687ad235f8b821d1072feaac709d6e157a8a2cb391999959275751b77bff35f"
+    },
+    "council": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/council/SKILL.md",
+      "computedHash": "fde35509a828ed8aed1a62228e91d5dc5f4cc81521518e14dad68eed3341c24c"
+    },
+    "file-pr": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/file-pr/SKILL.md",
+      "computedHash": "89b51d486783f10f625c9c81e1fc1f1dc2c5fbb0351f11983a3193443f0bdf9e"
+    },
+    "full-send": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/full-send/SKILL.md",
+      "computedHash": "5820596e6a8a1d58d2266b327c1a461f20283f2c17534975d17e4711b3297242"
+    },
+    "full-stop": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/full-stop/SKILL.md",
+      "computedHash": "5f72a27096f7fff167f65bf82656bf6fa214ae4db13723f76a1505e6dfbbbbd7"
+    },
+    "github-templates": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/github-templates/SKILL.md",
+      "computedHash": "786400d592f44a62ff86e6293932c3eca08e6e81b49c8e1c3b0b51ab7cb89242"
+    },
+    "grill-me": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/grill-me/SKILL.md",
+      "computedHash": "9e6fcfa9e8a78032f39748215597b2432a42c5197348472d7e574ec8d223eace"
+    },
+    "grilling": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/grilling/SKILL.md",
+      "computedHash": "ad1a314685361fc2b7ff724f819769bf8a8882c19435d56d8f27cf501da20bcc"
+    },
+    "leaving-pr-comments": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/leaving-pr-comments/SKILL.md",
+      "computedHash": "5040060237f8cc8def39243edd5f87fc2317bea45c1b87679a97b19966372a7d"
+    },
+    "modernize": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/modernize/SKILL.md",
+      "computedHash": "3131a98549ebd6b136700c110833b2b3d0c366dd74232c5c0ec2d8e3c64d2fae"
+    },
+    "sol-loop": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/sol-loop/SKILL.md",
+      "computedHash": "07baad1e63c362878524786965f64861404044b4dc40be6d4d690064ad21f998"
+    },
+    "takeover": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/takeover/SKILL.md",
+      "computedHash": "423c4ae53a1965178d477b44ebdb90e8d21c878286827523c35575f76778d863"
+    },
+    "writing-code-comments": {
+      "source": "qoax-community/qoax-agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/qoax-agent-skills/skills/writing-code-comments/SKILL.md",
+      "computedHash": "6a409ebe1085937cb329292a13e0d7932a8d44b6cd48d4da042398e845cd7379"
+    }
+  }
+}

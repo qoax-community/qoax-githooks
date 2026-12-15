@@ -1,0 +1,5 @@
+interface:
+  display_name: "Babysit PR"
+  short_description: "Monitor a PR through review and CI"
+policy:
+  allow_implicit_invocation: false

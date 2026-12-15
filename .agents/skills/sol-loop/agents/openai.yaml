@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sol Loop"
+  short_description: "Review a change with GPT Sol until both agree"
+policy:
+  allow_implicit_invocation: false

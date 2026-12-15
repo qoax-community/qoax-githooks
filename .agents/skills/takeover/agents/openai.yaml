@@ -1,0 +1,5 @@
+interface:
+  display_name: "Takeover"
+  short_description: "Finish existing work and keep its credit"
+policy:
+  allow_implicit_invocation: false
