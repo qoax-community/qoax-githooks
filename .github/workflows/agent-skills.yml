@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           persist-credentials: false
-      - uses: qoax-community/qoax-agent-skills@7d0bee852818b5b6985ea09fa7d0b0b3ca287a0e # v1.2.0
+      - uses: qoax-community/qoax-agent-skills@5fba22d8911501f178658abaa42d955678dce594 # v1.2.1
 
   upstream:
     name: Skills are current
@@ -42,7 +42,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           persist-credentials: false
-      - uses: qoax-community/qoax-agent-skills@7d0bee852818b5b6985ea09fa7d0b0b3ca287a0e # v1.2.0
+      - uses: qoax-community/qoax-agent-skills@5fba22d8911501f178658abaa42d955678dce594 # v1.2.1
         with:
           upstream: "true"
           other-sources: report
